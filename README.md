@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 À propos
 
-Développeur full-stack avec **3 ans d'expérience**, je conçois des applications web et mobiles, de l'API à l'interface. Je travaille surtout sur des plateformes de **paiement**, d'**e-commerce** et de **réservation en ligne**.
+Développeur full-stack avec **plus de 4 ans d'expérience**, je conçois des applications web et mobiles, de l'API à l'interface. Je travaille surtout sur des plateformes de **paiement**, d'**e-commerce** et de **réservation en ligne**.
 
 En parallèle, j'explore la **computer vision** et le **machine learning** à travers des projets personnels.
 
