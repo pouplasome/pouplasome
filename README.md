@@ -2,22 +2,22 @@
 
 # 👋 Bonjour, je suis Poupla SOME
 
-### Développeur full-stack · Passionné par l'IA médicale
+### Développeur full-stack · Applications web, mobiles et API
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 </div>
 
 ## 🧑‍💻 À propos
 
-Développeur full-stack avec **3 ans d'expérience**, je conçois des applications web, du frontend à la base de données. En parallèle, je construis des projets d'IA pour progresser en **machine learning** et en **computer vision**.
+Développeur full-stack avec **3 ans d'expérience**, je conçois des applications web et mobiles, de l'API à l'interface. Je travaille surtout sur des plateformes de **paiement**, d'**e-commerce** et de **réservation en ligne**.
 
-Mon objectif : mettre ces compétences au service de la santé, parce que je crois que l'IA peut sauver des vies.
+En parallèle, j'explore la **computer vision** et le **machine learning** à travers des projets personnels.
 
-🤝 **Ouvert aux collaborations**, en particulier sur des projets d'IA médicale.
+🤝 **Ouvert aux collaborations** sur des projets web, mobiles ou IA.
 
 ## 🚀 Projet phare
 
