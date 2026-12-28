@@ -19,13 +19,37 @@ En parallèle, j'explore la **computer vision** et le **machine learning** à tr
 
 🤝 **Ouvert aux collaborations** sur des projets web, mobiles ou IA.
 
-## 🚀 Projet phare
+## 🚀 Projets
 
-### 🪪 [OCR-ID-Card](https://github.com/pouplasome/OCR-ID-Card)
+### Web, mobile et API
 
-Extrait automatiquement les informations d'une photo de carte d'identité grâce à la reconnaissance optique de caractères (OCR).
+**🚌 GTT-App · Réservation de billets de car**<br>
+API de gestion des lignes, des départs et des billets, avec une application mobile Android et iOS : le voyageur choisit son siège, réserve, paie par mobile money ou en gare et garde son billet QR code sur son téléphone.<br>
+`FastAPI` · `PostgreSQL` · `React Native` · `TypeScript`
 
-`Python` · `Computer Vision` · `OCR` · `Traitement d'image`
+**🛒 E-commerce avec paiement échelonné (tontine)**<br>
+API d'une boutique en ligne où le client commande un article et le règle en plusieurs échéances, avec rappels automatiques et pénalités de retard configurables.<br>
+`Node.js` · `Express` · `TypeScript` · `PostgreSQL` · `Prisma`
+
+**💳 API de paiement mobile money**<br>
+Microservice qui gère et vérifie les paiements Orange, Moov et MTN pour plusieurs applications, puis les prévient par webhook.<br>
+`FastAPI` · `PostgreSQL` · `Redis` · `Docker`
+
+**🌿 Tiis-raaga · Médecine traditionnelle au Burkina Faso**<br>
+Plateforme bilingue français-anglais pour trouver des plantes médicinales, des herboristes et des jardins sur une carte, et vérifier un produit homologué par QR code.<br>
+`Django` · `PostgreSQL` · `HTMX` · `Leaflet`
+
+### Intelligence artificielle
+
+**🪪 [OCR-ID-Card](https://github.com/pouplasome/OCR-ID-Card) · Lecture de cartes d'identité**<br>
+Prototype qui extrait les informations d'une photo de carte d'identité burkinabè grâce à la reconnaissance optique de caractères (OCR).<br>
+`Python` · `OpenCV` · `Tesseract`
+
+**🔬 Fungi-Detector · Classification d'images de champignons**<br>
+Application qui analyse une image et affiche les classes les plus probables avec leur score de confiance.<br>
+`TensorFlow` · `ResNet50` · `SVM` · `Streamlit`
+
+*Seul le code d'OCR-ID-Card est public, les autres dépôts sont privés.*
 
 ## 🛠️ Stack technique
 
