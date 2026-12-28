@@ -31,13 +31,13 @@ Extrait automatiquement les informations d'une photo de carte d'identité grâce
 
 | Domaine | Technologies |
 | :-- | :-- |
-| **Langages** | Python, JavaScript, Java, PHP, SQL |
-| **Frontend** | React, Angular, Vue.js, JavaFX |
+| **Langages** | Python, JavaScript, TypeScript, Java, PHP, SQL |
+| **Frontend et mobile** | React, React Native, Angular, Vue.js, JavaFX |
 | **Backend** | Node.js, Express, FastAPI, Django, Laravel, Symfony, Laminas |
 | **Bases de données** | PostgreSQL, MySQL, MongoDB |
 | **Machine learning** | TensorFlow, Keras, Scikit-Learn, OpenCV |
 | **Data** | NumPy, Pandas, Matplotlib, Seaborn |
-| **Outils** | Git, Joblib |
+| **Outils** | Git, Docker, Joblib |
 
 ## 📫 Me contacter
 
