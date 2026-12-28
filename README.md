@@ -32,7 +32,7 @@ API d'une boutique en ligne où le client commande un article et le règle en pl
 `Node.js` · `Express` · `TypeScript` · `PostgreSQL` · `Prisma`
 
 **💳 API de paiement mobile money**<br>
-Microservice qui gère et vérifie les paiements Orange, Moov et MTN pour plusieurs applications, puis les prévient par webhook.<br>
+Microservice qui gère et vérifie les paiements Orange et Moov pour plusieurs applications, puis les prévient par webhook.<br>
 `FastAPI` · `PostgreSQL` · `Redis` · `Docker`
 
 **🌿 Tiis-raaga · Médecine traditionnelle au Burkina Faso**<br>
